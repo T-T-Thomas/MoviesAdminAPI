@@ -11,7 +11,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowReactClient", policy =>
     {
-        policy.WithOrigins("http://localhost:5173") // update port if different
+        policy.WithOrigins("http://localhost:4173")
               .AllowAnyHeader()
               .AllowAnyMethod();
     });
