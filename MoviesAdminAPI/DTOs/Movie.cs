@@ -20,6 +20,6 @@ namespace MoviesAdminAPI.DTOs
         public string? ImageUrl { get; set; } = string.Empty;
 
         [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-        public List<Review> Reviews { get; set; } = null;
+        public List<Review>? Reviews { get; set; } = null;
     }
 }
